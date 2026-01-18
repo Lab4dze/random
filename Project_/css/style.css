@@ -1,0 +1,465 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&display=swap');
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+/* #homepage {
+  height: 500vh;
+} */
+header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  background-color: rgb(228, 228, 228);
+  height: 70px;
+}
+.p1 {
+  font-size: 26px;
+  font-family: Poppins;
+  font-style: bold;
+  font-weight: 700;
+  line-height: 100%;
+  letter-spacing: 0%;
+  transition: all 0.3s;
+}
+.btns1 {
+  display: flex;
+  width: 500px;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 16px;
+}
+.btn1 {
+  border: none;
+  background-color: transparent;
+  font-family: Roboto;
+  font-size: 18px;
+  line-height: 100%;
+  font-weight: 600;
+  letter-spacing: 0%;
+  transition: all 0.3s ;
+  text-decoration: none;
+  color: black;
+  position: relative;
+  padding-bottom: 2px;
+}
+.btns2 {
+  display: flex;
+  width: 410px;
+  gap: 12px;
+  font-size: 18px;
+  font-family: Roboto;
+  font-weight: 600;
+  letter-spacing: 0%;
+  line-height: 100%;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+.Contact_us{
+  padding: 12px 36px 12px 36px;
+  font-size: 18px;
+  font-family: Roboto;
+  font-weight: 600;
+  letter-spacing: 0%;
+  line-height: 100%;
+  border-radius: 8px;
+  color: green;
+  border: 1px solid green;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.Contact_us:hover{
+  cursor: pointer;
+  scale: 1.06;
+}
+.Register{
+  padding: 12px 36px 12px 36px;
+  font-size: 18px;
+  font-family: Roboto;
+  font-weight: 600;
+  letter-spacing: 0%;
+  line-height: 100%;
+  border-radius: 8px;
+  background-color: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.Register:hover{
+  cursor: pointer;
+  scale: 1.06;
+}
+.btn1:hover{
+  color: green;
+  cursor: pointer;
+  scale: 1.06;
+}
+.p1:hover{
+  scale:1.06;
+  cursor: pointer;
+}
+.btn1::before{
+  content: " ";
+  position: absolute;
+  bottom: 0;
+  width: 0%;
+  height: 1px;
+  background-color: green;
+  transition: all 0.5s;
+}
+.btn1:hover::before{
+  width: 100%;
+}
+.hpzmain{
+  width: 100%;
+  height: 400vh;
+  display: flex;
+  flex-direction: column;
+}
+.hpzmainzimg{
+  width: 100%;
+  height: 100%;
+  background-image: url(./background.jpg);
+  display: flex;
+  background-repeat: no-repeat;
+  background-size: cover;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 70px;
+  position: absolute;
+  top: 0;
+}
+.hpztxtscntr{
+  width: 100%;
+  /* position: relative;
+  top: 1200px; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  bottom: 0;
+}
+.hpzmainimgtxt{
+  position: relative;
+  bottom: 90px;
+  text-align: center;
+  backdrop-filter: blur(8px);
+  padding: 35px;
+  border-radius: 30px;
+}
+.hpzimgzp1{
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 120%;
+  font-family: Raleway;
+  color: rgb(0, 0, 0);
+}
+.hpzimgzp2{
+  font-size: 64px;
+  font-weight: 700;
+  font-style: bold;
+  line-height: 120%;
+  font-family: Raleway;
+  color: rgb(0, 0, 0);
+}
+.hpzimgzp3{
+  font-size: 20px;
+  font-weight: 500;
+  font-family: Raleway;
+  width: 627px;
+  text-align: center;
+  color: white;
+}
+.hpzmixedpht{
+  width: 580px;
+  height: 376px;
+}
+.hpzmixedimg{
+  width: 100%;
+  height: 100%;
+}
+.hpzmixed{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  height: 395px;
+  width: 1240px;
+}
+.hpztxts{
+  height: 395px;
+  width: 630px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.hpztxts1{
+  font-family: Raleway;
+  font-weight: 700;
+  font-size: 16px;
+  color: green;
+  width: 201px;
+  height: 19px;
+}
+.hpztxts2{
+  font-family: Raleway;
+  font-weight: 700;
+  font-size: 48px;
+  width: 716px;
+  height: 116px;
+}
+.hpztxts3{
+  font-family: "Open Sans";
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 180%;
+  letter-spacing: 2%;
+  width: 630px;
+  height: 128px;
+}
+.hpztxts4{
+  font-family: "Open Sans";
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 180%;
+  letter-spacing: 2%;
+  width: 603px;
+  height: 96px;
+}
+.hpzgoa{
+  width: 100%;
+  height: 712px;
+  /* position: relative;
+  top: 1250px; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hpzmainzgoa{
+  height: 100%;
+  width: 1217px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+.hpzgoazfirst{
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  justify-content: center;
+  width: 1196px;
+  height: 258px;
+  gap: 42px;
+}
+.hpzgoaz1{
+  width: 314px;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-top: 40px;
+}
+.hpzgoazsecond{
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  justify-content: center;
+  width: 1196px;
+  height: 258px;
+  gap: 42px;
+}
+.hpzgoazwhy{
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.hpzgoazwhyzp1{
+  color: black;
+  font-family: Raleway;
+  font-weight: 700;
+  font-size: 44px;
+  line-height: 46px;
+}
+.hpzgoazwhyzp2{
+  font-family: Open Sans;
+  font-size: 20px;
+}
+.hpzgoazp1{
+  font-family: Raleway;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 36px;
+  color: green;
+}
+.hpzgoazp2{
+  font-family: Open Sans;
+  font-size: 16px;
+  line-height: 180%;
+}
+.hpzcourses{
+  width: 100%;
+  height: 737px;
+  background-color: #EFF4F8;
+  /* position: relative;
+  top: 1280px; */
+  padding-left: 108px;
+  padding-right: 108px;
+  padding-bottom: 82px;
+  padding-top: 82px;
+}
+.hpzcoursesztxt{
+  width: 466px;
+  height: 397px;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+.hpzcourseszp1{
+  font-family: Raleway;
+  font-weight: 700;
+  font-size: 64px;
+  line-height: 100%;
+  min-width: 476px;
+  transition: all 1s;
+  cursor: pointer;
+}
+.hpzcourseszp1:hover{
+  scale: 1.07;
+}
+.hpzcourseszp2{
+  font-size: 20px;
+  font-family: Cabin;
+  line-height: 36px;
+  letter-spacing: 2%;
+  margin-top: 20px;
+  transition: all 1s;
+  cursor: pointer;
+}
+.hpzcoursesA{
+  text-decoration: none;
+  color: white;
+  background: green;
+  width: 277px;
+  height: 66px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  letter-spacing: 2%;
+  line-height: 46px;
+  font-family: Cabin;
+  margin-top: 15px;
+  transition: all 1s;
+}
+.hpzcoursesA:hover{
+  scale: 1.08;
+}
+.hpzcourseszp2:hover{
+  scale: 1.08;
+}
+.hpzcourseszcntr{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+}
+.hpzcourseszphts{
+  display: flex;
+  flex-direction: column;
+  width: 716px;
+  height: 573px;
+  gap: 16px;
+  justify-content: center;
+}
+.hpzcourseszfirstimg{
+  background-image: url(Designing.png);
+  width: 715px;
+  height: 302px;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 24px;
+}
+.hpzcourseszscndimg{
+  background-image: url(frontend.png);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 350px;
+  height: 255px;
+  background-size: cover;
+  gap: 18px;
+  text-align: center;
+}
+.hpzcourseszthirdimg{
+  background-image: url(software.png);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 350px;
+  height: 255px;
+  background-size: cover;
+  gap: 18px;
+  text-align: center;
+  
+}
+#noonezzc{
+  transition: all 1s;
+  cursor: pointer;
+}
+#noonezzc:hover{
+  scale: 1.1;
+}
+.hpzphtscllm{
+  display: flex;
+  gap: 20px;
+}
+.hpzcourseszphtszcntr{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.hpzcourseszimgztxtz1{
+  color: white;
+  font-family: Cabin;
+  font-weight: 700;
+  font-size: 48px;
+  letter-spacing: 2%;
+  line-height: 46px;
+}
+.hpzcourseszimgztxtz2{
+  color: white;
+  font-family: Raleway;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 36px;
+}
+.hpzcourseszimgztxtz3{
+  color: white;
+  font-family: Raleway;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 36px;
+  width: 300px;
+}
